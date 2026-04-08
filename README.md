@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Sufyan 👋
 
-<!--
-**sufyan1105/sufyan1105** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Master's student in AI & Robotics at Hof University of Applied Sciences, Germany,
+with a Bachelor's in AI & Data Science.
 
-Here are some ideas to get you started:
+I'm passionate about turning raw data into meaningful insights using
+Python, Machine Learning, and Data Science techniques.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+- Languages: Python, SQL, JavaScript
+- Libraries: Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn
+- Tools: Jupyter Notebook, Git, Google Colab
+
+## 📂 Featured Projects
+- 🎤 Audio-to-Text AI Bot — speech recognition + multilingual translation
+- 🏠 House Price Prediction — regression model with Scikit-learn
+- 🍷 Wine Quality Prediction — classification ML project
+- ⛽ Mileage Prediction — EDA + regression analysis
+
+## 📫 Let's connect
+- LinkedIn: linkedin.com/in/sufyan-kadiwala-a35717290
+- Open to: Werkstudent | Internship | Remote Data Science roles
