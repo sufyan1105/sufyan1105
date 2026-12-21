@@ -5,7 +5,7 @@ I build data and ML projects end to end: pipelines, models, evaluation, and depl
 
 **Open to:** Werkstudent · Internship · Data Science / ML / Data Engineering roles in Germany
 
-[Portfolio](https://sufyankadiwala.de) · [LinkedIn](https://linkedin.com/in/sufyan-kadiwala-a35717290)
+[Portfolio](https://sufyankadiwala.de) · [LinkedIn](https://www.linkedin.com/in/sufyan-arshad-kadiwala-a35717290/)
 
 ---
 
